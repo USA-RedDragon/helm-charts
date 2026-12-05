@@ -8,7 +8,7 @@ controllers:
           # -- MariaDB image repository.
           repository: mariadb
           # -- MariaDB image tag.
-          tag: lts@sha256:1cac8492bd78b1ec693238dc600be173397efd7b55eabc725abc281dc855b482
+          tag: lts@sha256:627879448e584e4483ca080e2278c504e222324a745185b4e313a4e9a5ae3bba
         env:
           # -- MariaDB root password file path. Must match secret volume with existing key.
           MARIADB_ROOT_PASSWORD_FILE: /secret/mariadb-root-password
